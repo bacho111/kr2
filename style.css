@@ -1,0 +1,36 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    transition: background-color 0.3s;
+}
+
+.note { color: #666; }
+
+section {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 20px;
+    background: #fff;
+}
+
+button { padding: 8px 16px; margin-right: 8px; cursor: pointer; }
+input { padding: 8px; width: 260px; }
+
+.menu {
+    display: none;
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    width: 200px;
+}
+.menu.open { display: block; }
+.menu li { padding: 10px; border: 1px solid #ccc; cursor: pointer; }
+.menu li.active { background: #4f46e5; color: #fff; }
+
+#counter { font-size: 80px; }
+
+.controls { display: flex; gap: 10px; margin-bottom: 16px; }
+.cards { display: flex; flex-wrap: wrap; gap: 16px; }
+.card { border: 1px solid #ccc; border-radius: 8px; padding: 12px; width: 220px; }
+.card h3 { font-size: 14px; margin: 0 0 8px; }
